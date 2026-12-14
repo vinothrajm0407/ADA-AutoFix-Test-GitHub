@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | ShopNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">ShopNest</a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="products.html">Shop</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a><a href="account.html">My account</a></nav>
+</header>
+<main>
+  <h1>Sign in to ShopNest</h1>
+  <p class="muted">Demo account: demo@accesszen.test / Demo@123</p>
+  <form id="login-form" action="account.html" method="post" novalidate>
+    <div class="row"><label for="login-email">Email</label><input id="login-email" name="email" type="email" autocomplete="username" required></div>
+    <div class="row"><label for="login-password">Password</label><input id="login-password" name="password" type="password" autocomplete="current-password" required></div>
+    <p id="login-error" class="error" role="alert"></p>
+    <p><button type="submit" class="btn">Sign in</button></p>
+  </form>
+  <script>
+    document.getElementById("login-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var email = document.getElementById("login-email").value.trim().toLowerCase();
+      var password = document.getElementById("login-password").value;
+      if (email !== "demo@accesszen.test" || password !== "Demo@123") {
+        document.getElementById("login-error").textContent = "Incorrect email or password.";
+        return;
+      }
+      localStorage.setItem("shopnest-signed-in", "1");
+      location.href = "account.html";
+    });
+  </script>
+</main>
+<footer>&copy; 2026 ShopNest &middot; demo store for accessibility testing</footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My account | ShopNest</title>
+  <link rel="stylesheet" href="style.css">
+  <script>if (localStorage.getItem("shopnest-signed-in") !== "1") location.replace("login.html");</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">ShopNest</a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="products.html">Shop</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a><a href="account.html" aria-current="page">My account</a></nav>
+</header>
+<main>
+  <h1>My account</h1>
+  <p class="muted">Members-only page: you only see it after signing in.</p>
+  <!-- A11Y-TEST: image-alt (profile photo has no alt) -->
+  <img src="img/avatar.svg" class="avatar profile-photo">
+  <!-- A11Y-TEST: button-name (icon-only edit button) -->
+  <button class="icon-btn edit-profile"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  <!-- A11Y-TEST: aria-required-parent (role=tab outside a tablist) -->
+  <div class="tabs"><span role="tab" class="account-tab">Orders</span><span role="tab" class="account-tab">Saved</span></div>
+  <table>
+    <thead><tr><th>Order</th><th>Item</th><th>Price</th></tr></thead>
+    <tbody>
+      <tr><td>#1014</td><td>Wireless Earbuds</td><td>$79</td></tr>
+      <tr><td>#1024</td><td>Desk Lamp</td><td>$35</td></tr>
+    </tbody>
+  </table>
+  <h2>Loyalty card</h2>
+  <!-- A11Y-TEST: object-alt (<object> with no text alternative) -->
+  <object data="img/item3.svg" type="image/svg+xml" class="loyalty-card" width="240" height="160"></object>
+  <p><button class="btn" id="sign-out" type="button">Sign out</button></p>
+  <script>
+    document.getElementById("sign-out").addEventListener("click", function () {
+      localStorage.removeItem("shopnest-signed-in");
+      location.href = "login.html";
+    });
+  </script>
+</main>
+<footer>&copy; 2026 ShopNest &middot; demo store for accessibility testing</footer>
+</body>
+</html>
