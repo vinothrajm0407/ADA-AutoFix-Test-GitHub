@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- A11Y-TEST: document-title (no <title>) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">ShopNest</a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="products.html">Shop</a><a href="cart.html" aria-current="page">Cart</a><a href="checkout.html">Checkout</a></nav>
+</header>
+<main>
+  <h1>Your cart</h1>
+  <table>
+    <thead><tr><th>Item</th><th>Qty</th><th>Price</th></tr></thead>
+    <tbody>
+      <tr><td>Canvas Backpack</td><td>1</td><td>$49</td></tr>
+      <tr><td>Steel Water Bottle</td><td>1</td><td>$19</td></tr>
+    </tbody>
+  </table>
+  <p class="price">Total: $68</p>
+  <!-- A11Y-TEST: aria-command-name (role=button with an icon and no name) -->
+  <div role="button" tabindex="0" class="remove-item"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path d="M5 6h14M9 6V4h6v2M7 6l1 14h8l1-14" fill="none" stroke="currentColor" stroke-width="2"/></svg></div>
+  <!-- A11Y-TEST: aria-required-attr (role=checkbox without aria-checked) -->
+  <div role="checkbox" tabindex="0" class="check gift-option">Add a gift note</div>
+  <!-- A11Y-TEST: aria-hidden-focus (focusable link inside aria-hidden) -->
+  <div aria-hidden="true" class="continue-box"><a href="products.html">Continue browsing</a></div>
+  <p><a class="btn" href="checkout.html">Go to checkout</a></p>
+</main>
+<footer>&copy; 2026 ShopNest &middot; demo store for accessibility testing</footer>
+</body>
+</html>

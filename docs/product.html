@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- A11Y-TEST: html-has-lang (no lang on <html>) -->
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canvas Backpack | ShopNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">ShopNest</a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="products.html">Shop</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <!-- A11Y-TEST: aria-allowed-attr (aria-checked is not allowed on an image) -->
+    <img src="img/item1.svg" alt="Canvas Backpack" aria-checked="true" class="product-photo">
+    <div>
+      <h1>Canvas Backpack</h1>
+      <p class="price">$49</p>
+      <a class="btn" href="cart.html">Add to cart</a>
+      <!-- A11Y-TEST: aria-valid-attr-value (aria-expanded must be true or false) -->
+      <button class="btn spec-toggle" aria-expanded="maybe">Show details</button>
+    </div>
+  </div>
+  <h2>Details</h2>
+  <!-- A11Y-TEST: definition-list (<p> directly inside <dl>) -->
+  <dl class="spec-list">
+    <dt>Material</dt><dd>Recycled canvas</dd>
+    <dt>Weight</dt><dd>0.8 kg</dd>
+    <dt>Warranty</dt><dd>2 years</dd>
+    <p>Details are checked by our team.</p>
+  </dl>
+</main>
+<footer>&copy; 2026 ShopNest &middot; demo store for accessibility testing</footer>
+</body>
+</html>

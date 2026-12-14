@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | ShopNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">ShopNest</a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="products.html" aria-current="page">Shop</a><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a></nav>
+</header>
+<main>
+  <h1>All products</h1>
+  <div class="toolbar">
+    <!-- A11Y-TEST: label (search field has no label at all) -->
+    <span class="muted">Search</span><input type="search" class="product-search">
+    <!-- A11Y-TEST: select-name (sort menu has no label) -->
+    <select class="sort-select">
+      <option>Most popular</option>
+      <option>Price: low to high</option>
+      <option>Price: high to low</option>
+    </select>
+  </div>
+  <!-- A11Y-TEST: list (<div> directly inside <ul>) -->
+  <ul class="filters">
+    <li><span class="chip">All</span></li>
+    <div class="chip">On sale</div>
+    <li><span class="chip">New arrivals</span></li>
+  </ul>
+  <p>Customer rating
+    <!-- A11Y-TEST: svg-img-alt (svg role=img with no name) -->
+    <svg role="img" class="rating-stars" width="90" height="18" viewBox="0 0 90 18"><rect width="72" height="18" fill="#9a6700"/></svg>
+  </p>
+  <div class="grid">
+    <div class="card"><img src="img/item1.svg" alt="Canvas Backpack"><h2>Canvas Backpack</h2><p class="price">$49</p><a class="btn" href="product.html">View product</a></div>
+    <div class="card"><img src="img/item2.svg" alt="Steel Water Bottle"><h2>Steel Water Bottle</h2><p class="price">$19</p><a class="btn" href="product.html">View product</a></div>
+    <div class="card"><img src="img/item3.svg" alt="Wireless Earbuds"><h2>Wireless Earbuds</h2><p class="price">$79</p><a class="btn" href="product.html">View product</a></div>
+    <div class="card"><img src="img/item4.svg" alt="Desk Lamp"><h2>Desk Lamp</h2><p class="price">$35</p><a class="btn" href="product.html">View product</a></div>
+    <div class="card"><img src="img/item5.svg" alt="Running Shoes"><h2>Running Shoes</h2><p class="price">$89</p><a class="btn" href="product.html">View product</a></div>
+    <div class="card"><img src="img/item6.svg" alt="Cotton Hoodie"><h2>Cotton Hoodie</h2><p class="price">$45</p><a class="btn" href="product.html">View product</a></div>
+  </div>
+</main>
+<footer>&copy; 2026 ShopNest &middot; demo store for accessibility testing</footer>
+</body>
+</html>

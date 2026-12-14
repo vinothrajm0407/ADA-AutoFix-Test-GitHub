@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- A11Y-TEST: meta-viewport (zoom disabled) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Checkout | ShopNest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">ShopNest</a>
+  <nav class="site-nav" aria-label="Main"><a href="index.html">Home</a><a href="products.html">Shop</a><a href="cart.html">Cart</a><a href="checkout.html" aria-current="page">Checkout</a></nav>
+</header>
+<main>
+  <h1>Checkout</h1>
+  <form action="#" method="post">
+    <div class="row"><label for="name">Full name</label><input id="name" type="text" autocomplete="name"></div>
+    <!-- A11Y-TEST: autocomplete-valid (invalid autocomplete token) -->
+    <div class="row"><label for="email">Email</label><input id="email" type="email" autocomplete="nope-email"></div>
+    <div class="row"><label for="address">Address</label><input id="address" type="text" autocomplete="street-address"></div>
+    <!-- A11Y-TEST: label (postcode field has no label) -->
+    <div class="row"><span class="muted">Postcode</span><input type="text" class="postcode-input"></div>
+    <h2>Store pickup location</h2>
+    <!-- A11Y-TEST: frame-title (iframe has no title) -->
+    <iframe srcdoc="&lt;p style='font-family:Arial'&gt;Map preview&lt;/p&gt;"></iframe>
+    <p><button type="submit" class="btn">Place order</button></p>
+  </form>
+</main>
+<footer>&copy; 2026 ShopNest &middot; demo store for accessibility testing</footer>
+</body>
+</html>
