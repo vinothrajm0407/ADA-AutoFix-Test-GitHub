@@ -14,7 +14,7 @@ main{max-width:1040px;margin:0 auto;padding:28px}
 .card img{width:100%;border-radius:8px}
 .price{font-weight:bold;color:#1f2328}
 .muted{color:#57606a}
-.promo-note{color:#b0b4ba}
+.promo-note{color: #727579}
 .toolbar{display:flex;gap:12px;margin:16px 0}
 .toolbar input,.toolbar select,form input,form select{padding:8px 10px;border:1px solid #8c959f;border-radius:6px;font-size:15px}
 .filters{display:flex;gap:10px;list-style:none;padding:0}
